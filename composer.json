@@ -36,6 +36,7 @@
         "drupal/paragraphs": "^1.0",
         "drupal/slick": "^3.0",
         "drupal/slick_views": "^3.0",
+        "drupal/splide": "^2.0",
         "drupal/statistics": "^1.0",
         "drupal/superfish": "^1.8",
         "drupal/views_slideshow": "^5.0",
