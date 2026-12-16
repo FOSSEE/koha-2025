@@ -19,7 +19,7 @@
         "drupal/admin_toolbar": "3.5.3",
         "drupal/classy": "^2.0",
         "drupal/colorbox": "^2.0",
-        "drupal/core": "^11.0",
+        "drupal/core": "11.4.14",
         "drupal/core-composer-scaffold": "^11.0",
         "drupal/core-project-message": "^11.0",
         "drupal/core-recommended": "^11.0",
@@ -126,6 +126,11 @@
         }
     },
     "require-dev": {
-        "drupal/upgrade_status": "^4.3"
+        "drupal/core-composer-scaffold": "11.4.14",
+        "drupal/core-project-message": "11.4.14",
+        "drupal/core-recommended": "11.4.14",
+        "drupal/core-vendor-hardening": "11.4.14",
+        "drupal/upgrade_status": "^5.0",
+        "drush/drush": "^13"
     }
 }
